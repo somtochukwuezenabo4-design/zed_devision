@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Zed DevVision</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">Zed<span>DevVision</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">☾</button>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content container">
+
+            <div class="hero-text">
+
+                <p class="intro">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Digital Ricky</span></h1>
+
+                <h2>Creative Developer | Designer | Problem Solver</h2>
+
+                <p>
+                    I create beautiful, modern and responsive digital
+                    experiences that bring ideas to life.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">View Work</a>
+                    <a href="#contact" class="btn secondary-btn">Let's Connect</a>
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img src="My Logo.jpg" alt="Digital Ricky profile photo">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about section" id="about">
+
+        <div class="container">
+
+            <h2 class="section-title">About <span>Me</span></h2>
+
+            <div class="about-content">
+
+                <div class="about-image">
+                    <img src="My Logo.jpg" alt="About me">
+                </div>
+
+                <div class="about-text">
+
+                    <h3>I'm a Creative Developer</h3>
+
+                    <p>
+                        I'm a passionate developer who builds beautiful
+                        and functional websites using HTML and CSS.
+                        I specialize in creating responsive, user-friendly
+                        interfaces that provide seamless experiences
+                        across all devices.
+                    </p>
+
+                    <p>
+                        With a strong eye for design and a commitment
+                        to clean code, I transform ideas into engaging
+                        digital products. I'm always exploring new
+                        technologies and techniques to stay ahead
+                        and continuously improve my craft.
+                    </p>
+
+                    <a href="#contact" class="btn primary-btn">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects section" id="projects">
+
+        <div class="container">
+
+            <h2 class="section-title">My <span>Projects</span></h2>
+
+            <p class="section-description">
+                Some of the things I've worked on.
+            </p>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <div class="project-icon">01</div>
+                    <h3>Project One</h3>
+                    <p>Modern website/web app design.</p>
+                    <a href="#home">Learn More →</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon">02</div>
+                    <h3>Project Two</h3>
+                    <p>Creative UI design.</p>
+                    <a href="#contact">Learn More →</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon">03</div>
+                    <h3>Project Three</h3>
+                    <p>Responsive layout.</p>
+                    <a href="https://ricky-portfolio-site.netlify.app/" target="_blank" rel="noopener noreferrer">Learn More →</a>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+
+        <div class="container">
+
+            <h2 class="section-title">Contact <span>Me</span></h2>
+
+            <p class="section-description">
+                Have a project in mind? Let's work together.
+            </p>
+
+            <div class="contact-content">
+
+                <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field"
+                    action="/success.html">
+
+                    <input type="hidden" name="form-name" value="contact">
+
+                    <p hidden>
+                        <label>Don't fill this out:
+                            <input name="bot-field">
+                        </label>
+                    </p>
+
+                    <input type="text" name="name" placeholder="Your Name" aria-label="Your Name" required>
+
+                    <input type="email" name="email" placeholder="Your Email" aria-label="Your Email" required>
+
+                    <textarea name="message" placeholder="Your Message" aria-label="Your Message" rows="6"
+                        required></textarea>
+
+                    <button type="submit" class="btn primary-btn">
+                        Send Message
+                    </button>
+
+                </form>
+
+                <div class="contact-info">
+
+                    <h3>OR CONTACT</h3>
+
+                    <p>Let's connect directly on WhatsApp.</p>
+
+                    <a href="https://wa.me/2349027258082" target="_blank" rel="noopener noreferrer"
+                        class="whatsapp-btn">
+                        WhatsApp: +234 902 725 8082
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Zed DevVision. All Rights Reserved.</p>
+            <a href="#home">Back to Top ↑</a>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
