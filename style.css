@@ -97,6 +97,7 @@ header {
 .logo {
     font-size: 1.5rem;
     font-weight: 800;
+    margin: 0;
 }
 
 .nav-links {
@@ -269,7 +270,7 @@ header {
 
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
     gap: 25px;
     margin-top: 50px;
 }
@@ -387,6 +388,8 @@ footer {
     padding: 25px 0;
     background: #11121c;
     color: white;
+    position: sticky;
+    bottom: 0;
 }
 
 footer .container {
